@@ -1,0 +1,1 @@
+root#useradd -u 54331 -g oinstall -G dba,asmdba,asmoper,asmadmin,racdba grid 
